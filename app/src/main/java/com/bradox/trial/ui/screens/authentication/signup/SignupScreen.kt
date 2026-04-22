@@ -29,8 +29,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import androidx.navigation.compose.rememberNavController
+import com.bradox.trial.ui.theme.TrialTheme
 import com.bradox.trial.ui.theme.green_color
 import com.bradox.trial.ui.theme.primary
 import com.bradox.trial.ui.screens.navigation.ROUTES
@@ -120,5 +123,13 @@ fun SignupScreen(navController: NavController, modifier: Modifier = Modifier) {
         ) {
             Text(text = "Have an account ? Login")
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun SignupScreenPreview() {
+    TrialTheme {
+        SignupScreen(navController = rememberNavController())
     }
 }

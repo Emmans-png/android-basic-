@@ -21,8 +21,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import androidx.navigation.compose.rememberNavController
+import com.bradox.trial.ui.theme.TrialTheme
 import com.bradox.trial.ui.theme.green_color
 import com.bradox.trial.ui.theme.primary
 import com.bradox.trial.ui.screens.navigation.ROUTES
@@ -84,5 +87,13 @@ fun ForgotScreen(navController: NavController, modifier: Modifier = Modifier) {
                 text = "Return to Login"
             )
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun ForgotScreenPreview() {
+    TrialTheme {
+        ForgotScreen(navController = rememberNavController())
     }
 }
