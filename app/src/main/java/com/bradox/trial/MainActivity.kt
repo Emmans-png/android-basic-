@@ -37,7 +37,7 @@ fun TrialApp() {
     }
 }
 
-@Preview(showBackground = true, showSystemUi = true)
+@Preview(showBackground = true)
 @Composable
 fun TrialAppPreview() {
     TrialApp()
